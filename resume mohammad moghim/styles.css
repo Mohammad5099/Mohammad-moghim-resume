@@ -1,0 +1,48 @@
+/* Tech-Look Resume Styles – Gray + Blue Accent */
+
+/* ===== Root Variables ===== */ :root { --bg: #1e1f22; --card-bg: rgba(255, 255, 255, 0.06); --border: rgba(255, 255, 255, 0.12); --text: #e6e6e6; --blue: #3ea6ff; --blue-glow: rgba(62, 166, 255, 0.5); --radius: 18px; --transition: 0.3s ease; --font: "IRANSans", sans-serif; }
+
+body { background: var(--bg); color: var(--text); font-family: var(--font); margin: 0; padding: 0; line-height: 1.7; }
+body, p, h1, h2, h3, h4, h5, h6 {
+    color: #2c3e50; /* یک رنگ تیره و خوانا */
+  }
+
+/* ===== Header ===== */ .header { text-align: center; padding: 60px 20px; background: linear-gradient(135deg, #2a2d30, #17181a); border-bottom: 1px solid var(--border); }
+
+.header__avatar { width: 120px; height: 120px; border-radius: 50%; border: 3px solid var(--blue); box-shadow: 0 0 25px var(--blue-glow); object-fit: cover; }
+
+.header__name { margin-top: 20px; font-size: 2.2rem; font-weight: bold; }
+
+.header__job { color: var(--blue); text-shadow: 0 0 10px var(--blue-glow); }
+
+/* ===== Section Titles ===== */ .section__title { font-size: 1.6rem; color: var(--blue); margin-bottom: 20px; border-right: 4px solid var(--blue); padding-right: 10px; }
+
+.section { max-width: 900px; margin: 60px auto; padding: 20px; }
+
+/* ===== About ===== */ .about__text { background: var(--card-bg); padding: 20px; border-radius: var(--radius); border: 1px solid var(--border); backdrop-filter: blur(6px); }
+
+/* ===== Skills ===== */ .skills__grid { display: grid; gap: 20px; }
+
+.skill { background: var(--card-bg); padding: 20px; border-radius: var(--radius); border: 1px solid var(--border); position: relative; }
+
+.skill__name { font-size: 1.1rem; }
+
+.skill__bar { margin-top: 10px; height: 8px; background: #333; border-radius: 10px; overflow: hidden; }
+
+.skill__bar span { display: block; height: 100%; background: var(--blue); box-shadow: 0 0 10px var(--blue-glow); border-radius: 10px; }
+
+/* ===== Experience Timeline ===== */ .experience__list { border-right: 2px solid var(--blue); padding-right: 20px; margin-right: 10px; }
+
+.experience__item { padding: 20px; margin-bottom: 20px; background: var(--card-bg); border-radius: var(--radius); border: 1px solid var(--border); position: relative; }
+
+.experience__item::after { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--blue); position: absolute; right: -29px; top: 25px; box-shadow: 0 0 15px var(--blue-glow); }
+
+/* ===== Projects ===== */ .projects__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+
+.project__card { background: var(--card-bg); padding: 20px; border-radius: var(--radius); border: 1px solid var(--border); transition: var(--transition); }
+
+.project__card:hover { box-shadow: 0 0 20px var(--blue-glow); transform: translateY(-5px); }
+
+/* ===== Footer ===== */ .footer { text-align: center; padding: 40px; border-top: 1px solid var(--border); margin-top: 60px; color: #999; }
+
+/* ===== Responsive ===== / @media (max-width: 600px) { .section { padding: 10px; } .experiencelist { border-right: none; border-left: 2px solid var(--blue); padding-left: 20px; margin-left: 10px; } .experienceitem::after { right: auto; left: -29px; } } / --- Neumorphism Style Additions (E3) --- */ body { background: #e0e5ec; } .neu { background: #e0e5ec; border-radius: 20px; box-shadow:  8px 8px 16px #b8bec7, -8px -8px 16px #ffffff; padding: 20px; } .neu-inset { background: #e0e5ec; border-radius: 20px; box-shadow: inset 8px 8px 16px #b8bec7, inset -8px -8px 16px #ffffff; padding: 20px; } .neu-btn { background: #e0e5ec; border-radius: 16px; padding: 10px 20px; cursor: pointer; border: none; box-shadow: 6px 6px 12px #b8bec7, -6px -6px 12px #ffffff; transition: 0.2s ease-in-out; } .neu-btn:active { box-shadow: inset 6px 6px 12px #b8bec7, inset -6px -6px 12px #ffffff; }
